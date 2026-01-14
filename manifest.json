@@ -1,0 +1,24 @@
+{
+  "name": "Probashi Bangladesh Exchange Sheba",
+  "short_name": "Probashi",
+  "description": "Premium Money Exchange and Financial Wallet for Bangladeshis.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0059b3",
+  "theme_color": "#0059b3",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2830/2830284.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
